@@ -15,32 +15,18 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 02 - xiaohe
-  type: vless
-  server: de3newswallet.velnux.ir
-  port: 5031
-  uuid: 862fd00e-2a90-427c-be6b-2ba6c47809fc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dMOaYcJKvsgNdFhtr_0UU4i2JXPZ0lhXh1_PmcxZEGc
-  servername: www.hetzner.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - xiaohe
-  - 🇫🇮 FI 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - xiaohe
-  - 🇫🇮 FI 02 - xiaohe
 rules:
 - MATCH,PROXIES
