@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   type: ss
-  server: 168.222.66.9
+  server: 168.222.66.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -57,11 +57,26 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   type: ss
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+  type: vmess
+  server: 153.52.92.229
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +88,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +100,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 rules:
 - MATCH,PROXIES
