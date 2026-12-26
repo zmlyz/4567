@@ -27,6 +27,20 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
+  server: 104.16.82.253
+  port: 2087
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  network: ws
+  ws-opts:
+    path: /c216a10ece89acba?ed=2560
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  type: vless
   server: cdn.playremote.stream
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -47,6 +61,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -55,5 +70,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
